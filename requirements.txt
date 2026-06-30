@@ -1,0 +1,36 @@
+# StockSense AI - Dependencies
+# All libraries are free and open-source
+
+# --- Data Collection ---
+yfinance>=0.2.31
+requests>=2.31.0
+feedparser>=6.0.0
+
+# --- Data Processing ---
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- Technical Analysis ---
+ta>=0.11.0
+
+# --- Visualization & Charts ---
+matplotlib>=3.7.0
+
+# --- Terminal UI ---
+rich>=13.0.0
+
+# --- Excel Reports ---
+openpyxl>=3.1.0
+
+# --- PDF Reports ---
+reportlab>=4.0.0
+
+# --- Sentiment Analysis ---
+vaderSentiment>=3.3.2
+
+# --- Date Utilities ---
+python-dateutil>=2.8.2
+
+# --- Testing ---
+pytest>=7.4.0
+pytest-mock>=3.11.0

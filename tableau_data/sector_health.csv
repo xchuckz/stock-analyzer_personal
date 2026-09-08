@@ -1,0 +1,8 @@
+﻿sector,company_count,avg_health_score,min_health_score,max_health_score,avg_profitability,avg_financial_strength,avg_growth,avg_valuation,avg_risk,avg_momentum,avg_cash_flow,dominant_rating
+Consumer Cyclical,1,73.0,73.0,73.0,90.0,90.0,90.0,50.0,55.0,70.0,50.0,Good
+Communication Services,2,72.5,70.0,75.0,100.0,100.0,82.5,50.0,55.0,26.5,67.5,Good
+Healthcare,2,71.5,65.0,78.0,77.5,70.0,65.0,52.5,85.0,83.5,67.5,Good
+Energy,2,70.0,69.0,71.0,57.5,85.0,52.5,75.0,85.0,76.0,65.0,Good
+Technology,5,69.4,63.0,74.0,96.0,71.0,74.0,50.0,55.0,55.8,71.0,Good
+Financial Services,2,63.0,57.0,69.0,90.0,45.0,62.5,75.0,55.0,51.5,40.0,Good
+Consumer Defensive,1,60.0,60.0,60.0,75.0,55.0,55.0,40.0,85.0,20.0,80.0,Fair

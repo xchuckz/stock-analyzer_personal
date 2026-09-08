@@ -1,0 +1,16 @@
+﻿ticker,company_name,sector,snapshot_date,rsi,macd,macd_histogram,sma_50,sma_200,atr,adx,trend,rsi_signal,macd_signal_str,volume_trend,rsi_rank,momentum_rank,trend_strength_rank,rsi_zone,ma_crossover,rsi_deviation
+PFE,Pfizer Inc.,Healthcare,2026-08-24,71.7685,0.8201,0.1663,25.1143,25.2127,0.6017,42.0543,Moderately Bullish,Overbought,Bullish,Decreasing,1,15,1,Overbought,Death Cross,21.77
+XOM,ExxonMobil Holdings Corporation,Energy,2026-08-24,68.8581,4.5198,0.6546,148.1125,140.7399,3.6413,27.4774,Bullish,Bullish,Bullish,Decreasing,2,10,3,Neutral,Golden Cross,18.86
+MSFT,Microsoft Corporation,Technology,2026-08-24,62.9597,20.0189,-3.2298,419.092,429.4327,12.2973,34.0018,Moderately Bullish,Bullish,Bearish,Decreasing,3,4,2,Neutral,Death Cross,12.96
+JNJ,Johnson & Johnson,Healthcare,2026-08-24,61.837,4.1131,0.7321,254.828,230.4176,5.8621,21.7496,Bullish,Bullish,Bullish,Decreasing,4,9,5,Neutral,Golden Cross,11.84
+NVDA,NVIDIA Corporation,Technology,2026-08-24,51.0143,3.6559,-0.4048,207.577,195.1212,6.2633,16.8949,Bullish,Neutral,Bearish,Decreasing,5,12,9,Neutral,Golden Cross,1.01
+RELIANCE.NS,Reliance Industries Limited,Energy,2026-08-24,49.9436,3.4685,-0.3286,1306.65,1393.8655,19.3866,10.3148,Moderately Bullish,Neutral,Bearish,Decreasing,6,14,14,Neutral,Death Cross,0.06
+GS,"The Goldman Sachs Group, Inc.",Financial Services,2026-08-24,49.8608,-5.7893,-1.285,1053.3802,931.4022,29.626,10.7143,Moderately Bearish,Neutral,Bearish,Decreasing,7,7,13,Neutral,Golden Cross,0.14
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,2026-08-24,49.7416,3.4611,-1.5376,249.7288,238.326,7.4818,22.2416,Bullish,Neutral,Bearish,Decreasing,8,6,4,Neutral,Golden Cross,0.26
+INFY.NS,Infosys Limited,Technology,2026-08-24,49.4799,6.4563,-7.4173,1100.304,1302.2056,27.05,12.576,Moderately Bullish,Neutral,Bearish,Decreasing,9,2,12,Neutral,Death Cross,0.52
+JPM,JPMorgan Chase & Co.,Financial Services,2026-08-24,48.6401,4.0334,-1.9173,343.499,313.8333,6.2337,14.9322,Bullish,Neutral,Bearish,Decreasing,10,5,11,Neutral,Golden Cross,1.36
+AAPL,Apple Inc.,Technology,2026-08-24,47.3986,-1.4986,-0.367,309.9938,281.0285,7.6198,17.6667,Moderately Bearish,Neutral,Bearish,Decreasing,11,13,7,Neutral,Golden Cross,2.6
+GOOGL,Alphabet Inc.,Communication Services,2026-08-24,47.1588,-2.2928,-0.5972,351.7692,332.7675,9.3443,8.9428,Moderately Bearish,Neutral,Bearish,Decreasing,12,11,15,Neutral,Golden Cross,2.84
+TCS.NS,Tata Consultancy Services Limited,Technology,2026-08-24,46.4537,9.3225,-21.5373,2233.0132,2579.9929,58.6524,17.2806,Moderately Bullish,Neutral,Bearish,Decreasing,13,1,8,Neutral,Death Cross,3.55
+META,"Meta Platforms, Inc.",Communication Services,2026-08-24,38.6635,-14.0929,-4.2264,592.9702,623.3644,20.2583,15.8058,Bearish,Bearish,Bearish,Decreasing,14,3,10,Neutral,Death Cross,11.34
+WMT,Walmart Inc.,Consumer Defensive,2026-08-24,30.1203,-1.1339,-0.7448,113.3306,117.9574,2.9951,17.9227,Bearish,Bearish,Bearish,Increasing,15,8,6,Neutral,Death Cross,19.88

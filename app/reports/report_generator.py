@@ -56,7 +56,7 @@ class ReportGenerator:
         tech_analyzer = TechnicalAnalyzer(historical)
         technical_results = tech_analyzer.analyze()
 
-        val_analyzer = ValuationAnalyzer(ci, market_data)
+        val_analyzer = ValuationAnalyzer(financials.get("info") or ci, market_data)
         valuation_results = val_analyzer.analyze()
 
         growth_analyzer = GrowthAnalyzer(financials, ci, market_data)
